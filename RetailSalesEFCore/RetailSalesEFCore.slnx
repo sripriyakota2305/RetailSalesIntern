@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RetailSalesAPI/RetailSalesAPI.csproj" />
+  <Project Path="RetailSalesEFCore/RetailSalesEFCore.csproj" />
+</Solution>

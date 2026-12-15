@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../RetailSalesAPI/RetailSalesAPI.csproj" Id="3e5dc956-e325-48a6-9638-72737e6b48ec" />
+  <Project Path="RetailSalesEFCore.csproj" />
+</Solution>

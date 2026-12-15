@@ -1,0 +1,552 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5DC956-E325-48A6-9638-72737E6B48EC}|..\\RetailSalesAPI\\RetailSalesAPI.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\repositories\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:repositories\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5DC956-E325-48A6-9638-72737E6B48EC}|..\\RetailSalesAPI\\RetailSalesAPI.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5DC956-E325-48A6-9638-72737E6B48EC}|..\\RetailSalesAPI\\RetailSalesAPI.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5DC956-E325-48A6-9638-72737E6B48EC}|..\\RetailSalesAPI\\RetailSalesAPI.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5DC956-E325-48A6-9638-72737E6B48EC}|..\\RetailSalesAPI\\RetailSalesAPI.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5DC956-E325-48A6-9638-72737E6B48EC}|..\\RetailSalesAPI\\RetailSalesAPI.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesapi\\dto\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\models\\stgproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:models\\stgproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\retailsalesefcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:retailsalesefcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\data\\retailsalescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:data\\retailsalescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5DC956-E325-48A6-9638-72737E6B48EC}|..\\RetailSalesAPI\\RetailSalesAPI.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesapi\\retailsalesapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\models\\stgcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:models\\stgcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\models\\stgorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:models\\stgorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\models\\stgemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:models\\stgemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\data\\retailsalescontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:data\\retailsalescontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\migrations\\20261201062011_initialbaseline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:migrations\\20261201062011_initialbaseline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5DC956-E325-48A6-9638-72737E6B48EC}|..\\RetailSalesAPI\\RetailSalesAPI.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5DC956-E325-48A6-9638-72737E6B48EC}|..\\RetailSalesAPI\\RetailSalesAPI.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\migrations\\20261201064629_addseeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:migrations\\20261201064629_addseeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\migrations\\retailsalescontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:migrations\\retailsalescontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|c:\\users\\kameshwari sripriya\\source\\repos\\retailsales\\retailsalesefcore\\retailsalesefcore\\models\\out.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51055704-FE14-8B02-B483-BCD09DB1B298}|RetailSalesEFCore.csproj|solutionrelative:models\\out.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "Services\\PaymentService.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Services\\PaymentService.cs",
+              "RelativeToolTip": "Services\\PaymentService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:06:20.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:54:49.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:52:17.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "..\\RetailSalesAPI\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "..\\RetailSalesAPI\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:50:09.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "..\\RetailSalesAPI\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "..\\RetailSalesAPI\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:50:08.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "..\\RetailSalesAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "..\\RetailSalesAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:17:50.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:55:53.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:37:20.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:56:03.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\Repository.cs",
+              "RelativeToolTip": "Repositories\\Repository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wCEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:32:16.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:32:23.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "..\\RetailSalesAPI\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "..\\RetailSalesAPI\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:42:48.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Services\\OrderService.cs",
+              "RelativeToolTip": "Services\\OrderService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:38:21.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA8wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:41:19.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\DTO\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "..\\RetailSalesAPI\\DTO\\CreateProductDto.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\DTO\\CreateProductDto.cs",
+              "RelativeToolTip": "..\\RetailSalesAPI\\DTO\\CreateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:10:04.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RetailSalesEFCore.csproj",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\RetailSalesEFCore.csproj",
+              "RelativeDocumentMoniker": "RetailSalesEFCore.csproj",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\RetailSalesEFCore.csproj",
+              "RelativeToolTip": "RetailSalesEFCore.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T09:56:13.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StgProduct.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\StgProduct.cs",
+              "RelativeDocumentMoniker": "Models\\StgProduct.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\StgProduct.cs",
+              "RelativeToolTip": "Models\\StgProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:09:37.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Program.cs",
+              "RelativeDocumentMoniker": "..\\RetailSalesAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Program.cs",
+              "RelativeToolTip": "..\\RetailSalesAPI\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:13:16.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StgCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\StgCustomer.cs",
+              "RelativeDocumentMoniker": "Models\\StgCustomer.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\StgCustomer.cs",
+              "RelativeToolTip": "Models\\StgCustomer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wBMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T11:07:04.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RetailSalesAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\RetailSalesAPI.csproj",
+              "RelativeDocumentMoniker": "..\\RetailSalesAPI\\RetailSalesAPI.csproj",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\RetailSalesAPI.csproj",
+              "RelativeToolTip": "..\\RetailSalesAPI\\RetailSalesAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-03T07:49:17.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RetailSalesContext.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Data\\RetailSalesContext.cs",
+              "RelativeDocumentMoniker": "Data\\RetailSalesContext.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Data\\RetailSalesContext.cs",
+              "RelativeToolTip": "Data\\RetailSalesContext.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAADwv34AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T11:05:34.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StgEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\StgEmployee.cs",
+              "RelativeDocumentMoniker": "Models\\StgEmployee.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\StgEmployee.cs",
+              "RelativeToolTip": "Models\\StgEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:25:44.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StgOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\StgOrder.cs",
+              "RelativeDocumentMoniker": "Models\\StgOrder.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\StgOrder.cs",
+              "RelativeToolTip": "Models\\StgOrder.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA/wBUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:25:51.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "Services\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Services\\CustomerService.cs",
+              "RelativeToolTip": "Services\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T06:58:05.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RetailSalesContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Data\\RetailSalesContextFactory.cs",
+              "RelativeDocumentMoniker": "Data\\RetailSalesContextFactory.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Data\\RetailSalesContextFactory.cs",
+              "RelativeToolTip": "Data\\RetailSalesContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:19:52.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20261201062011_InitialBaseline.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Migrations\\20261201062011_InitialBaseline.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261201062011_InitialBaseline.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Migrations\\20261201062011_InitialBaseline.cs",
+              "RelativeToolTip": "Migrations\\20261201062011_InitialBaseline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:20:12.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\RetailSalesAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\appsettings.json",
+              "RelativeToolTip": "..\\RetailSalesAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-03T07:41:32.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\RetailSalesAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\RetailSalesAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-03T11:07:13.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T09:48:44.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20261201064629_AddSeedData.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Migrations\\20261201064629_AddSeedData.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261201064629_AddSeedData.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Migrations\\20261201064629_AddSeedData.cs",
+              "RelativeToolTip": "Migrations\\20261201064629_AddSeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAACLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:46:30.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RetailSalesContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Migrations\\RetailSalesContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\RetailSalesContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Migrations\\RetailSalesContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\RetailSalesContextModelSnapshot.cs",
+              "ViewState": "AgIAAE0BAAAAAAAAAAAUwGYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:21:12.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "out.cs",
+              "DocumentMoniker": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\out.cs",
+              "RelativeDocumentMoniker": "Models\\out.cs",
+              "ToolTip": "C:\\Users\\Kameshwari Sripriya\\source\\repos\\RetailSales\\RetailSalesEFCore\\RetailSalesEFCore\\Models\\out.cs",
+              "RelativeToolTip": "Models\\out.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T11:24:38.292Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

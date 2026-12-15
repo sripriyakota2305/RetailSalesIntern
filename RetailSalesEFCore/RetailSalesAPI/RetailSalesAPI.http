@@ -1,0 +1,53 @@
+@baseUrl = http://localhost:5141
+
+### Products
+GET {{baseUrl}}/api/products
+Accept: application/json
+
+### Products in a category
+GET {{baseUrl}}/api/products/by-category/Electronics
+Accept: application/json
+
+### Customers
+GET {{baseUrl}}/api/customers
+Accept: application/json
+
+### Customers in a city
+GET {{baseUrl}}/api/customers/by-city/Hyderabad
+Accept: application/json
+
+### Employees
+GET {{baseUrl}}/api/employees
+Accept: application/json
+
+### Employees by job title
+GET {{baseUrl}}/api/employees/by-job-title/Sales%20Executive
+Accept: application/json
+
+### Orders
+GET {{baseUrl}}/api/orders
+Accept: application/json
+
+### Orders by status
+GET {{baseUrl}}/api/orders/by-status/Completed
+Accept: application/json
+
+### Order items
+GET {{baseUrl}}/api/orderitems
+Accept: application/json
+
+### Order items for an order
+GET {{baseUrl}}/api/orderitems/by-order/3066
+Accept: application/json
+
+### Payments
+GET {{baseUrl}}/api/payments
+Accept: application/json
+
+### Payments for an order
+GET {{baseUrl}}/api/payments/by-order/3066
+Accept: application/json
+
+### Demonstrate centralized error handling
+GET {{baseUrl}}/api/products/test-error
+Accept: application/json
